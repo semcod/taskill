@@ -67,6 +67,11 @@ def main(ctx: click.Context, verbose: bool, config: str) -> None:
     to koru/coru for autonomous execution. Subcommands (run/status/init/…) keep
     the original doc-hygiene behavior.
     """
+    try:
+        from taskill.autoupdate import check_for_updates
+        check_for_updates("taskill")
+    except Exception:
+        pass
     _setup_logging(verbose)
     ctx.ensure_object(dict)
     ctx.obj["config_path"] = config
