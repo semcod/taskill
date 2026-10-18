@@ -4,11 +4,11 @@ build-backend = "hatchling.build"
 
 [project]
 name = "taskill"
-version = "0.1.17"
+version = "0.1.18"
 description = "Daily project hygiene: keep README / CHANGELOG / TODO in sync with reality. LLM-first, algorithmic fallback."
 readme = "README.md"
 requires-python = ">=3.10"
-license = "Apache-2.0"
+license = {text = "Apache-2.0"}
 authors = [
     { name = "Tom Sapletta" },
     {name = "Tom Sapletta", email = "tom@sapletta.com"},
@@ -23,7 +23,7 @@ dependencies = [
     "rich>=13.7",
     "goal>=2.1.218",
     "costs>=0.1.20",
-    "subactor-subllm @ git+https://github.com/subactor/subllm.git@505d89f505e90c7b40d98cafdc9104cc61072460",
+    "subactor-subllm",
 ]
 
 [project.optional-dependencies]
